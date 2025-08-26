@@ -1,0 +1,2 @@
+"use strict";var spans=document.querySelectorAll(".population"),numbers=Array.from(spans).map(function(t){return Number(t.textContent.replace(/,/g,""))}),total=numbers.reduce(function(t,e){return t+e},0),average=Math.round(total/numbers.length),span1=document.querySelector(".total-population");span1.textContent=total;var span2=document.querySelector(".average-population");span2.textContent=average;
+//# sourceMappingURL=js_get_data_DOM.f3c89bf6.js.map
